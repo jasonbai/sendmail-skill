@@ -1,0 +1,10 @@
+{
+  "to": [
+    "recipient1@example.com",
+    "recipient2@example.com"
+  ],
+  "cc": [],
+  "bcc": [],
+
+  "_comment": "Edit this file to manage your recipient lists"
+}

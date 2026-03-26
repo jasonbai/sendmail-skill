@@ -1,0 +1,26 @@
+{
+  "skill_name": "sendmail",
+  "evals": [
+    {
+      "id": 1,
+      "name": "basic-markdown",
+      "prompt": "发送一封测试邮件，内容包含：标题、列表、粗体和斜体",
+      "expected_output": "邮件成功发送，HTML正确渲染",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "complex-format",
+      "prompt": "发送一封包含代码块和表格的邮件",
+      "expected_output": "代码块和表格样式正确",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "chinese-content",
+      "prompt": "发送中文内容邮件",
+      "expected_output": "中文正确显示",
+      "files": []
+    }
+  ]
+}

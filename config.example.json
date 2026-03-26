@@ -1,0 +1,30 @@
+{
+  "smtp": {
+    "host": "smtp.example.com",
+    "port": 587,
+    "security": "starttls",
+    "username": "your-email@example.com",
+    "password": "your-password-or-app-code"
+  },
+  "sender": {
+    "email": "your-email@example.com",
+    "name": "Your Name"
+  },
+  "signature": {
+    "enabled": true,
+    "content": "---\n\n**Best regards,**  \n**Your Name**  \n*[https://yoursite.com](https://yoursite.com)*  \n*Powered by Claude Code*"
+  },
+  "subject_prefix": "",
+  "max_body_chars": 50000,
+  "debug": false,
+
+  "_help": {
+    "smtp.host": "SMTP服务器地址，如 smtp.qq.com, smtp.gmail.com",
+    "smtp.port": "端口，默认 starttls=587, ssl=465",
+    "smtp.security": "安全模式: starttls(默认), ssl, none",
+    "smtp.password": "QQ/163/Gmail 需要使用授权码，不是登录密码",
+    "signature.enabled": "是否启用签名 (true/false)",
+    "signature.content": "签名内容 (Markdown格式)",
+    "_more_config": "更多邮箱配置请参考 references/smtp-config.md"
+  }
+}

@@ -1,0 +1,18 @@
+# Personal configuration files (contain credentials)
+config.json
+recipients.json
+
+# Temporary files
+email_preview.html
+*.tmp
+
+# macOS
+.DS_Store
+
+# Claude local settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
